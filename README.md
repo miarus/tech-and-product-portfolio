@@ -12,6 +12,8 @@ A curated collection of hands-on technical, architecture, and UX design projects
    *Object-oriented Python scripts, custom iterators, functional programming, and JSON file handling.*
 4. **[Web Development (HTML & CSS) – "Avantobaari"](./04-web-development-avantobaari/README.md)**
    *Multipage ice-swimming guide built from scratch with HTML5 and CSS3.*
+5. **[Enterprise Integrations & APIs – Boomi, MuleSoft & Azure](./05-integrations-and-apis/README.md)**
+   *API-led connectivity, iPaaS workflows (Boomi, MuleSoft Anypoint, Azure Logic Apps), REST/SOAP, and JSON/XML/RAML.*
 
 ---
 
