@@ -20,5 +20,5 @@ A curated collection of hands-on technical, architecture, and UX design projects
 ## Cloud, Linux, Security & Integrations (Labs & Certifications)
 * **Red Hat Enterprise Linux (RH124):** Command-line administration, users/permissions, `systemd` services, DNF, networking/SSH, storage, and SELinux/container basics.
 * **Integrations & APIs:** Boomi certified, API & data flow modeling, CRM and marketing automation integrations.
-* **AWS Cloud Fundamentals:** Core services (VPC, EC2, S3, RDS), cloud architecture, pricing, and security concepts.
+- **[AWS Cloud Foundations](./aws-cloud-foundations/)**: Core services (IAM, VPC, EC2, S3, RDS, Auto Scaling), cloud architecture, pricing, and security concepts.
 * **Cybersecurity & Testing:** CompTIA Security+ (SY0-701) coursework & Capture the Flag (CTF) exercises, functional software testing.
